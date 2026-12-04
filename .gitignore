@@ -1,0 +1,16 @@
+# Binaries and build artifacts
+titlecase
+titlecase.exe
+*.exe
+*.out
+*.test
+
+# Coverage
+coverage.out
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
